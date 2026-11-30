@@ -1,6 +1,6 @@
 def tambah(a, b):
-    return 0
+    return a + b
 
 
 def kurang(a, b):
-    return 0
+    return a - b
