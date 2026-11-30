@@ -3,4 +3,4 @@ def tambah(a, b):
 
 
 def kurang(a, b):
-    return a - b
+    return 0
