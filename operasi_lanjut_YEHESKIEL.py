@@ -1,5 +1,5 @@
 def kali(a, b):
-    return 0
+    return a * b
 
 
 def bagi(a, b):
