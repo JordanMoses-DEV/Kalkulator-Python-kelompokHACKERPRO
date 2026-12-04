@@ -1,18 +1,26 @@
-# Kalkulator Python Sederhana
+# Kalkulator Python Sederhana - HACKERPRO
 
-Program kalkulator berbasis terminal yang dapat melakukan penjumlahan, pengurangan, perkalian, pembagian, perpangkatan, sisa bagi, persen, dan rata-rata.
+## Pendahuluan
 
-## Anggota Kelompok
+Kalkulator Python Sederhana adalah program berbasis terminal yang membantu pengguna melakukan perhitungan dasar tanpa aplikasi tambahan. Pengguna memilih operasi dari menu, memasukkan dua angka, lalu program menampilkan hasilnya. Program ini dibuat oleh Kelompok HACKERPRO sebagai tugas mata kuliah Pengenalan Pemrograman, sekaligus sebagai latihan kolaborasi menggunakan Git dan GitHub (branch, commit, Pull Request, dan merge).
 
-- Jordan Moses Tolongan - Project Maintainer, operasi persen dan rata-rata
-- Leon Langi - operasi tambah dan kurang
-- Yeheskiel Natan Tangkawarouw - operasi kali dan bagi
-- Vijaz Sondakh - operasi pangkat dan sisa bagi
+## Fitur Utama
 
-## Cara Menjalankan
+_(Bagian ini ditulis oleh Leon)_
 
-1. Pastikan Python sudah terpasang (cek: python --version)
-2. Clone repo: git clone https://github.com/JordanMoses-DEV/Kalkulator-Python-kelompokHACKERPRO.git
-3. Masuk ke folder: cd Kalkulator-Python-kelompokHACKERPRO
-4. Jalankan: python main.py
-5. Pilih menu 0-8, lalu masukkan dua angka
+## Panduan Instalasi
+
+_(Bagian ini ditulis oleh Yeheskiel)_
+
+## Panduan Menjalankan
+
+_(Bagian ini ditulis oleh Yeheskiel)_
+
+## Dokumentasi Teknis
+
+_(Bagian ini ditulis oleh Vijaz)_
+
+## Daftar Kontributor
+
+| Nama | NIM | Akun GitHub | Peran |
+|------|-----|-------------|-------|
