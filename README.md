@@ -33,10 +33,47 @@ _(Bagian ini ditulis oleh Yeheskiel)_
 
 ## Dokumentasi Teknis
 
-_(Bagian ini ditulis oleh Vijaz)_
+_### Struktur File
+
+| File | Isi |
+|------|-----|
+| `main.py` | Menu utama dan alur program |
+| `operasi_dasar_LEON.py` | Fungsi tambah dan kurang |
+| `operasi_lanjut_YEHESKIEL.py` | Fungsi kali dan bagi |
+| `operasi_tambahan_VIJAZ.py` | Fungsi pangkat dan sisa bagi |
+| `operasi_ekstra_JORDAN.py` | Fungsi persen dan rata-rata |
+
+### Flowchart
+
+```mermaid
+flowchart TD
+    A([Mulai]) --> B[Tampilkan menu 0 sampai 8]
+    B --> C[Pengguna memilih menu]
+    C --> D{Pilihan}
+    D -- "0" --> Z([Selesai])
+    D -- "Tidak valid" --> B
+    D -- "1 sampai 8" --> E[Input angka pertama dan kedua]
+    E --> F[Panggil fungsi operasi sesuai menu]
+    F --> G{"Pembagi 0 pada menu 4 atau 6?"}
+    G -- Ya --> H[Pesan error]
+    G -- Tidak --> I[Hitung hasil]
+    H --> J[Tampilkan hasil]
+    I --> J
+    J --> B
+```
+
+### Penjelasan
+
+1. Program dimulai dan menampilkan menu.
+2. Pengguna memilih menu. Jika memilih 0, program selesai. Jika pilihan tidak valid, menu ditampilkan lagi.
+3. Untuk menu 1 sampai 8, program meminta dua angka. Input selain angka ditolak dan diminta ulang.
+4. Program memanggil fungsi yang sesuai dari file operasi.
+5. Pada menu 4 (bagi) dan 6 (sisa bagi), jika angka kedua adalah 0, program menampilkan pesan error.
+6. Hasil ditampilkan, lalu program kembali ke menu._
 
 ## Daftar Kontributor
 
 | Nama | NIM | Akun GitHub | Peran |
 |------|-----|-------------|-------|
 | Leon Langi | 260211060034 | [leon26-web](https://github.com/leon26-web) | Contributor |
+| Vijaz Nataniel Sondakh | 260211060136 | [Vijaz-sondakh](https://github.com/Vijaz-sondakh) | Contributor |
