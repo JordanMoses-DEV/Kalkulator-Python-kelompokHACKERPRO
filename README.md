@@ -25,11 +25,47 @@ Fitur pendukung:
 - Menu berulang: kalkulator terus berjalan sampai pengguna memilih menu 0 (Keluar).
 ## Panduan Instalasi
 
-_(Bagian ini ditulis oleh Yeheskiel)_
+_1. Pasang Python 3 dari https://www.python.org/downloads. Saat pemasangan, centang "Add python.exe to PATH". Cek dengan perintah python --version.
+2. Pasang Git dari https://git-scm.com/downloads, lalu cek dengan perintah git --version.
+3. Unduh proyek:
+
+bash
+git clone https://github.com/JordanMoses-DEV/Kalkulator-Python-kelompokHACKERPRO.git
+
+
+4. Masuk ke folder proyek:
+
+bash
+cd Kalkulator-Python-kelompokHACKERPRO
+
+
+Program hanya memakai fitur bawaan Python, jadi tidak perlu pip install apa pun._
 
 ## Panduan Menjalankan
 
-_(Bagian ini ditulis oleh Yeheskiel)_
+_Jalankan perintah berikut di terminal dari dalam folder proyek:
+
+bash
+python main.py
+
+
+Jika python tidak dikenali di Windows, gunakan py main.py.
+
+Contoh penggunaan:
+
+
+=== KALKULATOR SEDERHANA ===
+1. Tambah
+2. Kurang
+...
+0. Keluar
+Pilih menu (0-8): 1
+Masukkan angka pertama: 5
+Masukkan angka kedua: 3
+Hasil: 8.0
+
+
+Ketik 0 lalu Enter untuk keluar dari program._
 
 ## Dokumentasi Teknis
 
