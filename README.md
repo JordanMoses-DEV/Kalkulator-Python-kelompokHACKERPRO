@@ -24,3 +24,4 @@ _(Bagian ini ditulis oleh Vijaz)_
 
 | Nama | NIM | Akun GitHub | Peran |
 |------|-----|-------------|-------|
+| Jordan Moses Tolongan | 260211060116 | [JordanMoses-DEV](https://github.com/JordanMoses-DEV) | Project Maintainer |
