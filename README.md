@@ -39,3 +39,4 @@ _(Bagian ini ditulis oleh Vijaz)_
 
 | Nama | NIM | Akun GitHub | Peran |
 |------|-----|-------------|-------|
+| Leon Langi | 260211060034 | [leon26-web](https://github.com/leon26-web) | Contributor |
