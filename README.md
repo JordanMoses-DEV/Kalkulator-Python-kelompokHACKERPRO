@@ -76,3 +76,4 @@ flowchart TD
 | Nama | NIM | Akun GitHub | Peran |
 |------|-----|-------------|-------|
 | Leon Langi | 260211060034 | [leon26-web](https://github.com/leon26-web) | Contributor |
+| Vijaz Nataniel Sondakh | 260211060136 | [Vijaz-sondakh](https://github.com/Vijaz-sondakh) | Contributor |
