@@ -25,7 +25,7 @@ Fitur pendukung:
 - Menu berulang: kalkulator terus berjalan sampai pengguna memilih menu 0 (Keluar).
 ## Panduan Instalasi
 
-_1. Pasang Python 3 dari https://www.python.org/downloads. Saat pemasangan, centang "Add python.exe to PATH". Cek dengan perintah python --version.
+1. Pasang Python 3 dari https://www.python.org/downloads. Saat pemasangan, centang "Add python.exe to PATH". Cek dengan perintah python --version.
 2. Pasang Git dari https://git-scm.com/downloads, lalu cek dengan perintah git --version.
 3. Unduh proyek:
 
@@ -39,11 +39,11 @@ bash
 cd Kalkulator-Python-kelompokHACKERPRO
 
 
-Program hanya memakai fitur bawaan Python, jadi tidak perlu pip install apa pun._
+Program hanya memakai fitur bawaan Python, jadi tidak perlu pip install apa pun.
 
 ## Panduan Menjalankan
 
-_Jalankan perintah berikut di terminal dari dalam folder proyek:
+Jalankan perintah berikut di terminal dari dalam folder proyek:
 
 bash
 python main.py
@@ -57,7 +57,12 @@ Contoh penggunaan:
 === KALKULATOR SEDERHANA ===
 1. Tambah
 2. Kurang
-...
+3. Kali
+4. Bagi
+5. Pangkat
+6. Sisa Bagi
+7. Persen
+8. Rata-rata
 0. Keluar
 Pilih menu (0-8): 1
 Masukkan angka pertama: 5
@@ -65,7 +70,7 @@ Masukkan angka kedua: 3
 Hasil: 8.0
 
 
-Ketik 0 lalu Enter untuk keluar dari program._
+Ketik 0 lalu Enter untuk keluar dari program.
 
 ## Dokumentasi Teknis
 
