@@ -72,10 +72,6 @@ Hasil: 8.0
 
 Ketik 0 lalu Enter untuk keluar dari program.
 
-
-
-
-
 ## Dokumentasi Teknis
 
 _### Struktur File
