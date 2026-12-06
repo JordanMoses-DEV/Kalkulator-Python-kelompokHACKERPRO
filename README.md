@@ -69,7 +69,7 @@ Ketik 0 lalu Enter untuk keluar dari program._
 
 ## Dokumentasi Teknis
 
-_### Struktur File
+### Struktur File
 
 | File | Isi |
 |------|-----|
@@ -105,7 +105,7 @@ flowchart TD
 3. Untuk menu 1 sampai 8, program meminta dua angka. Input selain angka ditolak dan diminta ulang.
 4. Program memanggil fungsi yang sesuai dari file operasi.
 5. Pada menu 4 (bagi) dan 6 (sisa bagi), jika angka kedua adalah 0, program menampilkan pesan error.
-6. Hasil ditampilkan, lalu program kembali ke menu._
+6. Hasil ditampilkan, lalu program kembali ke menu.
 
 ## Daftar Kontributor
 
