@@ -29,14 +29,16 @@ Fitur pendukung:
 2. Pasang Git dari https://git-scm.com/downloads, lalu cek dengan perintah git --version.
 3. Unduh proyek:
 
-bash
+```bash
 git clone https://github.com/JordanMoses-DEV/Kalkulator-Python-kelompokHACKERPRO.git
+```
 
 
 4. Masuk ke folder proyek:
 
-bash
+```bash
 cd Kalkulator-Python-kelompokHACKERPRO
+```
 
 
 Program hanya memakai fitur bawaan Python, jadi tidak perlu pip install apa pun.
@@ -45,8 +47,9 @@ Program hanya memakai fitur bawaan Python, jadi tidak perlu pip install apa pun.
 
 Jalankan perintah berikut di terminal dari dalam folder proyek:
 
-bash
+```bash
 python main.py
+```
 
 
 Jika python tidak dikenali di Windows, gunakan py main.py.
